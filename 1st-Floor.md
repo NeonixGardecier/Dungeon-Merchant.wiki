@@ -8,10 +8,15 @@ Slime (link needed)
 
 ## Resources
 Wheat (link needed)
+
 Carrot (link needed)
+
 Tin (link needed)
+
 Mushroom (link needed)
+
 Slime (link needed)
+
 
 ## Points of Interest
 **Farmers Town -** The Farmers Town features a shop which buys and sells farming items found on the floor.
