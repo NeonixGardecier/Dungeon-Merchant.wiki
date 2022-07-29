@@ -9,4 +9,4 @@ These wiki pages will list information about the boss
 
 Due to the nature of the information being given in these pages it is recommended not to view these pages if you wish to have the full experience playing the game, these pages are also named simply by floor.
 
-## Boss pages (by floor)
+## List of Bosses (by floor)
