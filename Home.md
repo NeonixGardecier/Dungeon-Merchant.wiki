@@ -6,3 +6,4 @@ Throughout Kasponia you will fight enemies from mere slimes to brutal bosses, fl
 This wikipedia page will be updated to serve as a guide
 
 ## Categories
+[Floors](https://github.com/NeonixGardecier/Dungeon-Merchant/wiki/Floors)
