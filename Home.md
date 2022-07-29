@@ -7,3 +7,5 @@ This wikipedia page will be updated to serve as a guide
 
 ## Categories
 [Floors](https://github.com/NeonixGardecier/Dungeon-Merchant/wiki/Floors)
+
+[Bosses (Spoiler)](https://github.com/NeonixGardecier/Dungeon-Merchant/wiki/Bosses)
